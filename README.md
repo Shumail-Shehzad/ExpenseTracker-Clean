@@ -12,7 +12,16 @@ A native iOS expense tracker built with Swift, UIKit, Storyboards, MVC and Core 
 The project contains XCTest unit tests and XCUITest UI tests for storage and application behavior. The existing 9 unit tests and 7 UI tests passed on Xcode 27.3 / iOS 27.3 during recovery verification.
 
 ## Run locally
-Open ExpenseTracker.xcodeproj in Xcode, select an iOS simulator and run the ExpenseTracker scheme.
+
+```bash
+git clone https://github.com/Shumail-Shehzad/ExpenseTracker-Clean.git
+cd ExpenseTracker-Clean
+open ExpenseTracker.xcodeproj
+```
+
+Select the ExpenseTracker scheme and an iPhone simulator in Xcode, then press Run.
+
+Create sample expenses, check totals and monthly categories, edit a record and restart to verify persistence. Run tests from Xcode's Test navigator or with Command-U.
 
 ## Screenshots
 | Dashboard | Add expense | Monthly summary | Dark mode |
